@@ -1,0 +1,20 @@
+{
+  "training": {
+    "Verano": 2001,
+    "Oto\u00f1o": 2406,
+    "Invierno": 2438,
+    "Primavera": 2474
+  },
+  "test": {
+    "Verano": 40,
+    "Oto\u00f1o": 66,
+    "Invierno": 43,
+    "Primavera": 51
+  },
+  "total": {
+    "Verano": 2041,
+    "Oto\u00f1o": 2472,
+    "Invierno": 2481,
+    "Primavera": 2525
+  }
+}
